@@ -1,2 +1,5 @@
+hk.chinamobile.com
+nr-data.net
 services.googleapis.cn
 supertop.co
+teambition.com

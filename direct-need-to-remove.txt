@@ -16,12 +16,15 @@ emacs-china.org
 galaxymacau.com
 galstars.net
 haitum.com
+hk.chinamobile.com
 hostloc.com
 itiger.com
 jiaoyou8.com
 kh.google.com
 kox.moe
 laonanren.com
+longbridgeapp.com
+longbridgehk.com
 lovart.ai
 mox.moe
 mypikpak.com
@@ -39,7 +42,9 @@ ntrqq.com
 nytlog.com
 shuangtv.net
 suppig.net
+teambition.com
 top
+us.ci
 ustclug.org
 vol.moe
 xclient.info
